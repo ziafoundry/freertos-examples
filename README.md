@@ -13,7 +13,7 @@ Six small FreeRTOS projects used to teach real-time operating systems in univers
 
 Each `src/main.c` starts with a comment explaining the idea and a few things to try.
 
-A two-minute demo (queue, a breakpoint inside a task, a mutex on a shared UART): https://youtu.be/zmP-A4p6Mng
+A two-minute narrated demo (queue, a breakpoint inside a task, a mutex on a shared UART): https://youtu.be/3oqVsDhYe8k
 
 ## Kernel and configuration
 - FreeRTOS kernel V11.3.3 (MIT licence), Cortex-M4F port, `heap_4`, 1 ms tick at a 50 MHz CPU clock. ZIA Studio adds the kernel automatically when a source file includes `FreeRTOS.h`; the kernel sources are not copied here.
