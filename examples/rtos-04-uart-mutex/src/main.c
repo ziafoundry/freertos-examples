@@ -13,6 +13,8 @@
  * priority of a higher task waiting for it (priority inheritance), so a low task cannot hold up a high one
  * for long.
  *
+ * The mutex is also what makes printf safe when two tasks print: printf itself has no lock.
+ *
  * This program uses the FreeRTOS kernel (MIT licence), which ZIA Studio adds when a file includes FreeRTOS.h.
  */
 #include <stdint.h>

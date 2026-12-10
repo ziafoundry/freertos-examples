@@ -11,6 +11,9 @@
  * be 5, 6 or 7 (configMAX_SYSCALL_INTERRUPT_PRIORITY in FreeRTOSConfig.h): 0 to 4 are above the kernel, which
  * cannot protect its lists from them. Try NVIC_SetPriority(GPIOF_IRQn, 2) and see the check stop the program.
  *
+ * On a real board SW2 bounces, so one press can be counted more than once. The simulator's buttons are ideal
+ * (they do not bounce), so here each press counts once.
+ *
  * This program uses the FreeRTOS kernel (MIT licence), which ZIA Studio adds when a file includes FreeRTOS.h.
  */
 #include <stdint.h>
