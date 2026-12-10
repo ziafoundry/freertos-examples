@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "parts": [
+    {
+      "id": "board",
+      "type": "zia-tm4c123g",
+      "x": -0.508,
+      "y": 1.016,
+      "rotate": 0,
+      "props": {}
+    },
+    {
+      "id": "pot1",
+      "type": "potentiometer",
+      "x": -37.846,
+      "y": 38.481,
+      "rotate": 0,
+      "props": {}
+    },
+    {
+      "id": "r1",
+      "type": "resistor",
+      "x": 68.58,
+      "y": 46.796,
+      "rotate": 0,
+      "props": {}
+    },
+    {
+      "id": "led1",
+      "type": "led",
+      "x": 92.71,
+      "y": 37.592,
+      "rotate": 0,
+      "props": {
+        "color": "yellow"
+      }
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": {
+        "part": "pot1",
+        "pin": "VCC"
+      },
+      "to": {
+        "part": "board",
+        "pin": "3V3"
+      },
+      "color": "#e5322d",
+      "points": []
+    },
+    {
+      "id": "w2",
+      "from": {
+        "part": "pot1",
+        "pin": "SIG"
+      },
+      "to": {
+        "part": "board",
+        "pin": "PE3"
+      },
+      "color": "#2fbf4a",
+      "points": []
+    },
+    {
+      "id": "w3",
+      "from": {
+        "part": "pot1",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "board",
+        "pin": "GND.3"
+      },
+      "color": "#111111",
+      "points": []
+    },
+    {
+      "id": "w4",
+      "from": {
+        "part": "board",
+        "pin": "PB6"
+      },
+      "to": {
+        "part": "r1",
+        "pin": "1"
+      },
+      "color": "#2f7dff",
+      "points": []
+    },
+    {
+      "id": "w5",
+      "from": {
+        "part": "r1",
+        "pin": "2"
+      },
+      "to": {
+        "part": "led1",
+        "pin": "A"
+      },
+      "color": "#ff8a1f",
+      "points": []
+    },
+    {
+      "id": "w6",
+      "from": {
+        "part": "led1",
+        "pin": "K"
+      },
+      "to": {
+        "part": "board",
+        "pin": "GND.6"
+      },
+      "color": "#111111",
+      "points": []
+    }
+  ]
+}

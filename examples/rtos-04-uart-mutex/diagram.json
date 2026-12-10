@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "parts": [
+    {
+      "id": "board",
+      "type": "zia-tm4c123g",
+      "x": -0.508,
+      "y": 1.016,
+      "rotate": 0,
+      "props": {}
+    }
+  ],
+  "wires": []
+}

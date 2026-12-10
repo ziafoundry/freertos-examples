@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "name": "FreeRTOS 2 Priorities",
+  "board": "zia-tm4c123g",
+  "build": {
+    "optimise": "debug",
+    "cStandard": "c11",
+    "cppStandard": "c++17",
+    "defines": {},
+    "includeDirs": [],
+    "assembly": "auto",
+    "startup": "auto",
+    "stackBytes": 1024,
+    "heapBytes": 0
+  }
+}
