@@ -5,7 +5,8 @@
  * (also as *), and the sizes hh h l ll z j t. Floating point values: every digit exact, up to 40 digits after
  * the point (zeros after that; %f of a value from 1.8e19 up: all of its digits), as newlib and glibc print them;
  * halves are rounded to even, as newlib and Keil's library do (2.5 with %.0f is "2").
- * The scanf family is in scanf.c. Every function is weak, so a program may bring its own. */
+ * ZIA Studio's library has the scanf family in scanf.c, which these examples do not need. Every function is
+ * weak, so a program may bring its own. */
 #include <stdarg.h>
 #include <stddef.h>
 #include <stdint.h>

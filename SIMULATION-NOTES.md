@@ -45,6 +45,8 @@ Each example was built twice: by ZIA Studio's build service, and by this reposit
 
 No run gave a simulator warning.
 
+The same day the six examples were also built with arm-none-eabi-gcc 13.2.1 (`make`, no warnings) and run with the same inputs. Against the clang builds above: the same UART output and LED pattern, with times within 0.2 ms; in rtos-02 a UART pin change and an LED change about 0.1 ms apart swap order; rtos-04's lines without the mutex mix in a different pattern (how they mix depends on timing), and with the mutex the lines are the same. No example has run on a real LaunchPad yet.
+
 ## Known differences from hardware
 
 - Integer instructions are checked in lockstep with Unicorn (QEMU based), not an Arm model. Exceptions and the NVIC are tested against the Armv7-M ARM and the TI data sheet; FPU results against separately computed IEEE-754 values.
